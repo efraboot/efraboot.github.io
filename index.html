@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="ec-version" content="v4-red-continua-hotmart-2026-09-17">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="Efraín Cabrera. Creador multimedia, músico y educador en Ibarra, Ecuador. Producción audiovisual, recursos digitales y sistemas para desbloquear tu creatividad.">
+  <meta property="og:title" content="Efraín Cabrera — Del bloqueo a la creación">
+  <meta property="og:description" content="Ideas, imágenes, música y sistemas para crear. Conoce mi trabajo y conversemos sobre tu próximo proyecto.">
+  <meta property="og:type" content="website">
+  <title>Efraín Cabrera — Del bloqueo a la creación</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BarlowCondensed-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="contenido.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="neuronas.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inicio">Saltar al contenido</a>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Efraín Cabrera, inicio"><img src="assets/logo.svg" width="170" height="54" alt="Efraín Cabrera"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menú <span aria-hidden="true">＋</span></button>
+    <nav id="navigation" aria-label="Navegación principal"><a href="#sobre-mi">Quién soy</a><a href="#trabajo">Mi trabajo</a><a href="#servicios">Servicios</a><a href="#recursos">Recursos</a><a href="#musica">Mi música</a><a class="nav-cta" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Quiero conversar sobre un proyecto.">Hablemos ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero hero-immersive" id="inicio" aria-labelledby="hero-title">
+      <div class="neural-panel" id="neural-panel">
+        <canvas id="neural-canvas" tabindex="0" role="img" aria-label="Red neuronal interactiva en todo el inicio. Mueve el cursor o toca para iluminar las conexiones. Con el teclado, usa las flechas y pulsa espacio." aria-describedby="neural-hint">Una red de neuronas conectadas representa el nacimiento de una idea.</canvas>
+      </div>
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="neural-label"><span>EL ORIGEN DE UNA IDEA</span><span aria-hidden="true">[ EC / 01 ]</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Efraín Cabrera / Creador multimedia</p>
+        <h1 id="hero-title">DEL BLOQUEO<br>A LA <span>CREACIÓN.</span></h1>
+        <p class="hero-intro" id="hero-intro">Las ideas se entrenan. Los proyectos se construyen. Te ayudo a encontrar el camino entre lo que imaginas y lo que puedes crear.</p>
+        <div class="actions"><a class="button orange" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Tengo una idea y quiero desarrollarla contigo.">Construyamos tu idea <span aria-hidden="true">↗</span></a><a class="text-link" href="#trabajo">Explorar mi trabajo ↓</a></div>
+      </div>
+      <div class="hero-footer"><p class="hero-location" id="location">Desde Ibarra, Ecuador. Para ideas de cualquier lugar.</p><div class="neural-bottom"><p id="neural-hint">Mueve el cursor. Enciende una idea.</p><button id="neural-pulse" type="button" aria-label="Iluminar la red neuronal">Encender ↗</button></div></div>
+    </section>
+    <div class="discipline-strip" aria-label="Disciplinas"><span>CREATIVIDAD</span><b aria-hidden="true">✳</b><span>AUDIOVISUAL</span><b aria-hidden="true">✳</b><span>MÚSICA</span><b aria-hidden="true">✳</b><span>INTELIGENCIA ARTIFICIAL</span></div>
+    <section class="about shell section" id="sobre-mi">
+      <p class="eyebrow">01 / Quién soy</p>
+      <div class="about-layout">
+        <figure class="about-portrait"><img id="portrait" src="assets/images/efrain.png" alt="Retrato de Efraín Cabrera" width="941" height="1672" loading="lazy"><figcaption><span>EFRAÍN CABRERA</span><span>IBARRA, ECUADOR</span></figcaption></figure>
+        <div class="about-copy"><h2>NO ME QUEDO<br>EN LA <span class="outline">IDEA.</span></h2><p class="lead">Encuentro la manera.<br>Y la llevo a la realidad.</p><p id="bio"></p><p id="bio-extra"></p><div class="tags"><span>Arte + tecnología</span><span>Ideas + ejecución</span><span>Aprender + crear</span></div></div>
+      </div>
+    </section>
+    <section class="work section shell" id="trabajo"><div class="section-head"><div><p class="eyebrow">02 / Portafolio</p><h2>IDEAS EN <span>MOVIMIENTO.</span></h2></div><p>Videoclips, historias y contenido.<br>Una selección de proyectos en los que he trabajado.</p></div><div id="videos" class="video-grid"></div><details class="more-videos"><summary>Ver más videoclips <span aria-hidden="true">＋</span></summary><div id="other-videos" class="video-grid"></div></details>
+      <div class="subsection-head"><h3>DEL ESCENARIO A TU PANTALLA.</h3><p>Conciertos y contenido para redes.</p></div><div id="reels" class="reel-grid"></div><div id="drive-work" class="link-row"></div>
+      <div class="subsection-head"><h3>HISTORIAS EN FOTOGRAFÍAS.</h3><a class="text-link" href="https://efraboot.pixieset.com" target="_blank" rel="noopener noreferrer">Portafolio completo ↗</a></div><div id="photos" class="photo-grid"></div><div id="galleries" class="gallery-list"></div>
+    </section>
+    <section class="services section shell" id="servicios"><div class="section-head"><div><p class="eyebrow">03 / Trabajemos juntos</p><h2>¿QUÉ VAMOS<br>A <span>CREAR?</span></h2></div><p>De la primera conversación a la pieza final.<br>Cada proyecto empieza con tu necesidad.</p></div><div id="services" class="services-list"></div></section>
+    <section class="mentoring shell" id="creatividad"><div><p class="eyebrow">Creatividad / Asesoría uno a uno</p><h2>TU PRÓXIMA IDEA<br>NECESITA <span>ESPACIO.</span></h2></div><div class="mentoring-copy"><p class="lead">Trae el bloqueo.<br>Construyamos un sistema.</p><p>En una charla o llamada exploramos tu proyecto, encontramos nuevas posibilidades y trabajamos con herramientas que puedas aprender a usar. Para proyectos artísticos, técnicos o cualquier idea que necesite avanzar.</p><a class="button light" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Quiero cotizar una asesoría de creatividad y design thinking. Mi proyecto es: ">Cotizar una asesoría <span aria-hidden="true">↗</span></a></div></section>
+    <section class="resources section" id="recursos"><div class="shell"><div class="section-head"><div><p class="eyebrow">04 / Recursos digitales</p><h2>MENOS FRICCIÓN.<br><span>MÁS CREACIÓN.</span></h2></div><p>Herramientas para darle forma a tus ideas.<br>Elige tu recurso y descubre nuevas formas de crear.</p></div><div id="products" class="product-grid"></div><div class="payment-note"><strong>Tus recursos, en Hotmart.</strong><p>Compra los packs de títulos, sonidos y LUTs desde sus páginas de Hotmart. Allí puedes consultar el precio y completar tu compra. Los prompts son gratuitos y están disponibles en Drive.</p></div><article class="course">
+      <div class="course-art course-cover-full"><img id="course-cover" src="assets/images/curso-creatividad.png" alt="Efraín Cabrera, curso Creatividad sin límites" width="1122" height="1402" loading="lazy"></div>
+      <div class="course-copy"><p class="eyebrow">En desarrollo / Mediados de 2027</p><h3>CREATIVIDAD<br>SIN LÍMITES.</h3><p>¿Y si la creatividad fuera un sistema que puedes entrenar? Explora rutinas y herramientas para salir del estancamiento, conectar ideas y convertirlas en proyectos.</p><a class="button dark" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Me interesa el curso Creatividad sin límites, previsto para mediados de 2027. Quisiera conocer más.">Preguntar por el curso ↗</a></div>
+      </article></div></section>
+    <section class="music shell section" id="musica"><div class="section-head"><div><p class="eyebrow">05 / Mi universo sonoro</p><h2>TAMBIÉN PIENSO<br>EN <span>MÚSICA.</span></h2></div><p>Mi música es otra forma de explorar ideas.<br>Escucha mis lanzamientos y acompáñame en Spotify.</p></div><div class="music-layout"><div id="music-player" class="music-player" aria-live="polite"></div><div id="releases" class="release-list" aria-label="Elegir lanzamiento"></div></div></section>
+    <section class="contact section shell" id="contacto"><p class="eyebrow">06 / La próxima idea empieza aquí</p><h2>HAGAMOS QUE<br><span>PASE.</span></h2><div class="contact-bottom"><p>¿Un proyecto en mente o una idea que no avanza?<br>Hablemos y encontremos por dónde empezar.</p><a class="button orange large" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Me gustaría trabajar contigo. Te cuento mi idea: ">Escríbeme por WhatsApp ↗</a></div><div id="socials" class="socials"></div></section>
+  </main>
+  <footer class="shell footer"><span>© <span id="year">2026</span> Efraín Cabrera</span><span>Ibarra, Ecuador / Hecho para crear.</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <a class="floating-contact" href="https://wa.me/593982964300" data-wa="Hola, Efraín. Quiero conversar contigo." aria-label="Contactar a Efraín por WhatsApp"><span aria-hidden="true">↗</span><span>Hablemos</span></a>
+  <dialog id="video-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title">Reproducir video</h2><button id="close-dialog" aria-label="Cerrar video">Cerrar ×</button></div><div id="video-frame"></div><p>¿No se reproduce? <a id="video-original" target="_blank" rel="noopener noreferrer">Abrir en YouTube ↗</a></p></dialog>
+  <noscript><div class="no-js">Para ver los reproductores y el catálogo, activa JavaScript. También puedes <a href="https://wa.me/593982964300">escribirme por WhatsApp</a>, <a href="https://efraboot.pixieset.com">visitar mi portafolio</a> o <a href="https://www.youtube.com/@efraboot">ver mi canal de YouTube</a>.</div></noscript>
+</body>
+</html>
