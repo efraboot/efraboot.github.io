@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0f11">
+  <title>Alejandro Bonifaz — RecapHouse</title>
+  <meta name="description" content="Portfolio de Alejandro Bonifaz, realizador, editor y productor audiovisual en Ecuador. RecapHouse.">
+  <link rel="icon" href="assets/recaphouse-favicon.png" type="image/png" sizes="64x64">
+  <link rel="preload" href="assets/alejandro.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cinema.css?v=4">
+  <link rel="stylesheet" href="recap.css?v=4">
+  <link rel="stylesheet" href="brands.css">
+  <link rel="stylesheet" href="booking.css?v=5">
+  <link rel="stylesheet" href="recaphouse.css?v=4">
+  <script src="config.js?v=5" defer></script>
+  <script src="booking.js?v=5" defer></script>
+  <script src="main.js?v=4" defer></script>
+  <script src="recap.js?v=4" defer></script>
+  <script src="brands.js" defer></script>
+  <script src="cinema.js?v=4" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="screen-header">
+    <div class="screen-nav">
+      <button class="screen-control screen-menu-toggle" type="button" aria-expanded="false" aria-controls="screen-menu"><span>Menú</span><span class="nav-icon menu-icon" aria-hidden="true"><i></i><i></i></span></button>
+      <a class="screen-control top-contact" href="#contacto"><span>Contacto</span><span class="nav-icon contact-icon" aria-hidden="true"></span></a>
+      <nav id="screen-menu" class="screen-menu" aria-label="Navegación principal" hidden>
+        <a href="#inicio">Inicio</a><a href="#recap">Recap</a><a href="#estudio">Alejandro</a><a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#marcas">Marcas</a><a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="recorrido" class="cinema" aria-label="Presentación del estudio">
+      <span id="recap" class="cinema-anchor" role="group" tabindex="-1" aria-label="Recap de RecapHouse"></span>
+      <span id="estudio" class="cinema-anchor" role="group" tabindex="-1" aria-label="Sobre Alejandro"></span>
+      <span id="proyectos" class="cinema-anchor" role="group" tabindex="-1" aria-label="Proyectos seleccionados"></span>
+      <div class="cinema-pin" data-cinema-stage data-phase="portrait">
+        <section class="scene-portrait" aria-labelledby="hero-title">
+          <img class="hero-image" src="assets/alejandro.webp" alt="Alejandro Bonifaz sostiene una cámara de cine" width="1080" height="1080" fetchpriority="high">
+          <div class="portrait-tone" aria-hidden="true"></div>
+          <img class="portrait-brand" src="assets/recap-logo-alpha.webp" alt="RecapHouse" width="290" height="62">
+          <div class="portrait-copy">
+            <p class="portrait-eyebrow" data-hero-role>Realizador audiovisual</p>
+            <h1 id="hero-title">Alejandro<br>Bonifaz<span>.</span></h1>
+            <p class="portrait-description">Dirección, producción y edición.</p>
+            <p class="portrait-location" data-location>Ibarra, Ecuador</p>
+          </div>
+          <a class="portrait-scroll" href="#recap"><span class="scroll-mark" aria-hidden="true"></span> Ver recap</a>
+        </section>
+        <div class="scene-curtain" aria-hidden="true"></div>
+        <section class="scene-recap" id="recap-scene" aria-labelledby="recap-title">
+          <div class="recap-player">
+            <h2 class="screen-reader-only" id="recap-title">Recap de RecapHouse</h2>
+            <div class="recap-screen"><video id="recap-video" src="assets/recap.mp4" poster="assets/recap-poster.webp" width="1920" height="1080" preload="none" muted playsinline loop aria-label="Recap de RecapHouse"></video></div>
+            <a class="recap-direct" href="assets/recap.mp4" target="_blank" rel="noopener">Abrir recap</a>
+          </div>
+        </section>
+        <div class="scene-statement">
+          <p>Lo que pasa en directo <em>merece quedarse.</em></p>
+        </div>
+        <section class="scene-film" aria-labelledby="studio-title">
+          <div class="film-window" data-film-window>
+            <video id="studio-video" src="assets/studio-motion.mp4" poster="assets/rodaje.webp" preload="none" muted playsinline loop aria-label="Video de una escena de rodaje junto al mar"></video>
+          </div>
+          <div class="film-shutter shutter-left" aria-hidden="true"><div class="shutter-image"><canvas width="1280" height="720"></canvas></div></div>
+          <div class="film-shutter shutter-right" aria-hidden="true"><div class="shutter-image"><canvas width="1280" height="720"></canvas></div></div>
+          <div class="film-copy">
+            <p class="film-label"><span></span> Sobre Alejandro</p>
+            <h2 id="studio-title">Detrás de<br>la cámara<span>.</span></h2>
+            <p class="film-description">Soy realizador, editor y productor audiovisual de Ibarra, Ecuador. Trabajo en conciertos, publicidad y eventos, desde la dirección hasta la edición.</p>
+            <a class="recap-direct" href="assets/studio-motion.mp4" target="_blank" rel="noopener">Abrir fragmento</a>
+          </div>
+        </section>
+        <section class="scene-stack" aria-labelledby="stack-title">
+          <h2 id="stack-title">Proyectos seleccionados</h2>
+          <div class="stack-deck" id="stack-deck"></div>
+          <div class="stack-controls">
+            <button class="stack-step" type="button" data-stack-prev aria-label="Proyecto anterior">Anterior</button>
+            <span class="stack-index" id="stack-index">01 / 03</span>
+            <button class="stack-step" type="button" data-stack-next aria-label="Proyecto siguiente">Siguiente</button>
+          </div>
+          <a class="stack-all" href="#archivo">Ver todos los proyectos</a>
+        </section>
+      </div>
+    </section>
+
+    <section id="archivo" class="projects frame" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div><h2 id="projects-title">Trabajo<br>seleccionado<span>.</span></h2></div>
+        <p>Tres proyectos conceptuales de muestra.</p>
+      </div>
+      <div class="projects-toolbar">
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="identidad" aria-pressed="false">Identidad</button>
+          <button type="button" data-filter="campana" aria-pressed="false">Campaña</button>
+          <button type="button" data-filter="arte" aria-pressed="false">Dirección de arte</button>
+        </div>
+        <span id="project-count" class="project-count" aria-live="polite">3 proyectos</span>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+      <noscript><p>Activa JavaScript para explorar las fichas de los proyectos y usar la agenda.</p></noscript>
+    </section>
+
+    <section id="servicios" class="service-scene" aria-labelledby="services-title">
+      <div class="service-scenery" aria-hidden="true"></div>
+      <div class="services frame">
+      <div class="section-heading"><div><p class="section-tag"><span></span> Servicios</p><h2 id="services-title">Formas de<br>trabajar<span>.</span></h2></div><p>Producción audiovisual para conciertos, publicidad y eventos.</p></div>
+      <div class="service-grid">
+        <div class="service-list" role="tablist" aria-label="Tipos de servicio" aria-orientation="vertical">
+          <button id="service-identidad" type="button" role="tab" aria-selected="true" aria-controls="service-panel" data-service="identidad"><span>Conciertos y eventos</span><span class="service-glyph" aria-hidden="true"></span></button>
+          <button id="service-campana" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="campana"><span>Publicidad audiovisual</span><span class="service-glyph" aria-hidden="true"></span></button>
+          <button id="service-auditoria" type="button" role="tab" aria-selected="false" aria-controls="service-panel" tabindex="-1" data-service="auditoria"><span>Producción y edición</span><span class="service-glyph" aria-hidden="true"></span></button>
+        </div>
+        <div class="service-panel" id="service-panel" role="tabpanel" aria-labelledby="service-identidad" tabindex="0">
+          <p class="section-tag"><span></span> Conciertos y eventos</p><h3>La energía de estar ahí.</h3><p>Cobertura audiovisual de conciertos y eventos, pensada para contar cómo se vivió desde el escenario y el público.</p>
+          <ul><li>Planificación de cobertura</li><li>Grabación en evento</li><li>Montaje del recap</li></ul>
+          <a class="pill pill-lime" href="#contacto" data-book="proyecto">Hablemos de tu evento</a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="marcas" class="brand-section" aria-labelledby="brands-title">
+      <div class="brand-transition" aria-hidden="true"></div>
+      <div class="brands-inner frame">
+        <div class="brands-heading"><p class="section-tag"><span></span> Colaboraciones</p><h2 id="brands-title">Marcas y artistas<span>.</span></h2></div>
+        <div id="brands-root"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact" aria-labelledby="contact-title" tabindex="-1">
+      <div class="contact-inner frame">
+        <div class="section-heading"><div><p class="section-tag"><span></span> Contacto</p><h2 id="contact-title">Hagamos<br>algo<span>.</span></h2></div><div class="contact-intro"><p>¿Tienes un proyecto en mente?</p><a href="mailto:contacto@alejandrobonifaz.com">Escríbeme por correo</a></div></div>
+        <div id="booking-root"></div>
+        <noscript><p>Activa JavaScript para consultar los días y horarios de asesoría.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer frame">
+    <a class="brand" href="#inicio" aria-label="RecapHouse, volver al inicio"><img class="footer-brand" src="assets/recap-logo-alpha.webp" alt="RecapHouse" width="290" height="62" loading="lazy"></a>
+    <p data-footer-note>Alejandro Bonifaz · RecapHouse</p>
+    <a class="footer-link" href="#inicio">Volver al inicio</a>
+  </footer>
+
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title">
+    <div class="case-content">
+      <button class="case-close" type="button" aria-label="Cerrar proyecto"><span aria-hidden="true">×</span></button>
+      <img class="case-image" id="case-image" alt="" width="1280" height="960">
+      <div class="case-body"><p class="section-tag" id="case-category"></p><h2 id="case-title"></h2><p class="case-description" id="case-description"></p><div class="case-detail"><div><h3>Idea</h3><p id="case-idea"></p></div><div><h3>Entregables</h3><ul id="case-deliverables"></ul></div></div>
+      <div class="case-navigation"><button class="pill pill-outline" type="button" id="case-prev">Anterior</button><button class="pill pill-dark" type="button" id="case-next">Siguiente proyecto</button></div></div>
+    </div>
+  </dialog>
+</body>
+</html>
